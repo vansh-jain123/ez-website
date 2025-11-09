@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+body {
+  background-color: #fbeee5;
+}
+
+body {
+  overflow: hidden;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+  scroll-behavior: smooth;
+}
+
+/*  RESPONSIVE  */
+
+@media (max-width: 640px) {
+  section {
+    padding: 3rem 1rem !important;
+  }
+  h1, h2, h3 {
+    font-size: 1.25rem !important;
+    text-align: center !important;
+  }
+  p {
+    font-size: 0.9rem !important;
+    line-height: 1.4 !important;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .hero-text, .about-content {
+    text-align: center !important;
+  }
+}
+
+/* Tablets (641px - 1024px)  */
+@media (min-width: 641px) and (max-width: 1024px) {
+  section {
+    padding: 4rem 2rem !important;
+  }
+  h1, h2, h3 {
+    font-size: 1.75rem !important;
+  }
+  .hero, .about-us {
+    flex-direction: column !important;
+    align-items: center;
+  }
+  .team-img, .about-img {
+    width: 80% !important;
+  }
+}
+
+
+
+
+
