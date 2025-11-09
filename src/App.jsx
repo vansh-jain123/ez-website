@@ -3,6 +3,8 @@ import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 
 // Main Homepage Sections
 import Navbar from "./components/Navbar";
+
+
 import Hero from "./components/Hero";
 import AboutTeam from "./components/AboutTeam";
 import AboutUs from "./components/AboutUs";
@@ -13,7 +15,7 @@ import Contact from "./components/Contact";
 // Individual Service Pages
 import FilmProduction from "./components/FilmProduction";
 import Branding from "./components/Branding";
-import ArtCuration from "./components/ArtCuration";
+import ArtCuration from "./components/ArtCuration";  
 
 export default function App() {
   return (
